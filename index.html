@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Recomendaciones para el Envío Exitoso de Correos - Google Workspace</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #334155;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+        }
+        .header {
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #1e3a8a;
+            font-size: 24px;
+            margin: 0 0 10px 0;
+        }
+        p.subtitle {
+            color: #64748b;
+            font-size: 15px;
+            margin: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+        }
+        th {
+            background-color: #1e40af;
+            color: #ffffff;
+            font-weight: 600;
+            text-align: left;
+            padding: 14px 18px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        td {
+            padding: 16px 18px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 14px;
+            vertical-align: top;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        tr:hover {
+            background-color: #f1f5f9;
+            transition: background-color 0.2s ease;
+        }
+        .col-title {
+            font-weight: 700;
+            color: #0f172a;
+            width: 25%;
+        }
+        .col-desc {
+            color: #334155;
+            width: 55%;
+        }
+        .col-link {
+            width: 20%;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .more-info-link {
+            display: inline-block;
+            color: #2563eb;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 6px 12px;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            background-color: #ffffff;
+            transition: all 0.2s ease;
+        }
+        .more-info-link:hover {
+            background-color: #2563eb;
+            color: #ffffff;
+            border-color: #2563eb;
+        }
+        .badge {
+            background-color: #dbeafe;
+            color: #1e40af;
+            font-size: 11px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Recomendaciones Estratégicas para el Envío de Correos Masivos</h1>
+        <p class="subtitle">Guía de cumplimiento y buenas prácticas para optimizar la entregabilidad en Google Workspace sin activar alertas de spam.</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Recomendación</th>
+                <th>Descripción y Buenas Prácticas</th>
+                <th style="text-align: center;">Documentación Oficial</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="col-title">
+                    Autenticación del Dominio
+                    <span class="badge">Crítico</span>
+                </td>
+                <td class="col-desc">
+                    Configura de forma obligatoria los registros <strong>SPF, DKIM y DMARC</strong> en el proveedor DNS de tu dominio corporativo. Estos protocolos validan criptográficamente tu identidad, garantizando a Google que el correo proviene realmente de tu empresa y previniendo suplantaciones.
+                </td>
+                <td class="col-link">
+                    <a href="https://support.google.com/a/answer/81126" target="_blank" class="more-info-link">Más información...</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-title">
+                    Modo de Envío Múltiple (Multi-send)
+                    <span class="badge">Recomendado</span>
+                </td>
+                <td class="col-desc">
+                    Utiliza la funcionalidad nativa de Gmail en Workspace para campañas medianas (límite de hasta 1,500 destinatarios con multi-send). Esta herramienta realiza envíos individuales de manera interna, eliminando la mala práctica de utilizar la copia oculta (CCO/BCC) y optimizando el flujo de entrega.
+                </td>
+                <td class="col-link">
+                    <a href="https://support.google.com/mail/answer/11243118" target="_blank" class="more-info-link">Más información...</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-title">
+                    Enlace de Cancelación de Suscripción
+                    <span class="badge">Obligatorio</span>
+                </td>
+                <td class="col-desc">
+                    Incluye siempre un mecanismo visible y claro de baja en un solo clic (One-Click Unsubscribe) en el cuerpo de tus mensajes corporativos o promocionales. Si utilizas el modo Multi-send de Gmail, este enlace se añade y se gestiona automáticamente para cumplir las normativas globales de Google.
+                </td>
+                <td class="col-link">
+                    <a href="https://support.google.com/a/answer/14229414" target="_blank" class="more-info-link">Más información...</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-title">
+                    Control del Umbral de Spam
+                    <span class="badge">Monitorear</span>
+                </td>
+                <td class="col-desc">
+                    Mantén la tasa de reportes de spam por parte de los usuarios estrictamente por debajo del <strong>0.3%</strong> (idealmente menor al 0.1%). Puedes dar seguimiento a este indicador registrando tu dominio en Google Postmaster Tools; cruzar este límite causará el bloqueo o filtrado de tus correos.
+                </td>
+                <td class="col-link">
+                    <a href="https://support.google.com/a/answer/10583247" target="_blank" class="more-info-link">Más información...</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-title">
+                    Depuración y Tasa de Rebote
+                    <span class="badge">Preventivo</span>
+                </td>
+                <td class="col-desc">
+                    Limpia con regularidad tus bases de datos antes de un envío. Elimina correos duplicados, mal escritos o inactivos. Una tasa alta de rebote (<em>Bounce Rate</em>) debido a direcciones inexistentes destruye la reputación del servidor de envío y activa bloqueos automáticos en Workspace.
+                </td>
+                <td class="col-link">
+                    <a href="https://support.google.com/a/answer/2405919" target="_blank" class="more-info-link">Más información...</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-title">
+                    Calentamiento de Cuentas (Warm-up)
+                    <span class="badge">Cuentas Nuevas</span>
+                </td>
+                <td class="col-desc">
+                    Si el dominio o la cuenta de Workspace acaban de ser creados, no realices envíos masivos repentinos de 900 correos de golpe. Incrementa el volumen diario progresivamente a lo largo de varias semanas para desarrollar un historial de envío positivo y "educar" a los algoritmos antispam.
+                </td>
+                <td class="col-link">
+                    <a href="https://support.google.com/a/answer/166852" target="_blank" class="more-info-link">Más información...</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
